@@ -1,0 +1,454 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: #1a1a1a; 
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #ff4757; 
+}
+
+footer {
+    background-color: #111;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+.hero-section {
+    position: relative;
+    background-image: url(d42ba248-662f-49a3-b59e-9bb829948ef5.jpg);
+
+    background-size: cover;      
+    background-position: center;   
+    height: 80vh;                
+    display: flex;               
+    justify-content: center;     
+    align-items: center;         
+    text-align: center;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); 
+    z-index: 1; 
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2; 
+    color: white; 
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;    
+    font-weight: bold;
+    margin-bottom: 20px;   
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+}
+
+.hero-content p {
+    font-size: 1.2rem;     
+    max-width: 600px;     
+    margin-left: auto;     
+    margin-right: auto;
+    margin-bottom: 30px;   
+    opacity: 0.9;        
+}
+
+.hero-content .btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ff4757;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;      
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.hero-content .btn:hover {
+    background-color: #ff6b81; 
+    transform: translateY(-3px); 
+}
+
+.attractions-container {
+    max-width: 1200px;
+    margin: 60px auto; 
+    padding: 0 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.cards-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column; 
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-placeholder {
+    height: 200px;
+    background-color: #f1f2f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+}
+
+.card-body {
+    padding: 25px;
+    background-color: #ffffff;
+    flex: 1; 
+}
+
+.card-body h3 {
+    font-size: 1.4rem;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.card-body p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+.card img {
+    width: 100%; 
+    height: 250px;         
+    object-fit: cover;
+    display: block;       
+}
+
+.food-container {
+    max-width: 1000px; 
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.food-list {
+    display: flex;
+    flex-direction: column;
+    gap: 60px; 
+}
+
+.food-item {
+    display: flex;
+    align-items: center; 
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.food-item:hover {
+    transform: translateY(-5px); 
+}
+
+.food-item.row-reverse {
+    flex-direction: row-reverse;
+}
+
+.food-img {
+    flex: 1;
+    height: 350px; 
+}
+
+.food-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+
+.food-info {
+    flex: 1;
+    padding: 40px;
+}
+
+.food-tag {
+    display: inline-block;
+    background-color: #ffeaa7;
+    color: #d63031;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.food-info h3 {
+    font-size: 1.8rem;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.food-info p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.food-meta {
+    font-size: 0.85rem;
+    color: #999;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .food-item, .food-item.row-reverse {
+        flex-direction: column;
+    }
+    .food-img {
+        width: 100%;
+        height: 250px;
+    }
+}
+/* --- 第四頁：行程推薦（時間軸）頁面樣式 --- */
+
+.itinerary-container {
+    max-width: 800px; /* 限制寬度讓時間軸更集中集中 */
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* 時間軸主線 */
+.timeline {
+    position: relative;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+/* 畫出時間軸中間那條垂直貫穿的灰色線 */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 120px; /* 讓線留在左邊，右邊留給內容 */
+    width: 4px;
+    height: 100%;
+    background-color: #e0e0e0;
+    border-radius: 2px;
+}
+
+/* 每個行程項目的排版 */
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: flex-start;
+}
+
+/* 時間文字樣式 */
+.timeline-time {
+    width: 100px;
+    text-align: right;
+    font-weight: bold;
+    color: #ff4757; /* 延用你的霓虹紅 */
+    font-size: 1.1rem;
+    padding-top: 15px;
+}
+
+/* 串在線上的圓圈徽章 */
+.timeline-badge {
+    position: absolute;
+    left: 102px; /* 剛好對準中間的垂直線 */
+    width: 40px;
+    height: 40px;
+    background-color: #1a1a1a; /* 配合導覽列的黑色 */
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* 行程內容白底卡片 */
+.timeline-content {
+    flex: 1;
+    margin-left: 50px; /* 閃開圓圈徽章的距離 */
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+/* 滑鼠懸停時卡片稍微放大 */
+.timeline-content:hover {
+    transform: scale(1.02);
+}
+
+.timeline-content h3 {
+    font-size: 1.3rem;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+}
+
+.timeline-content p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* 📱 手機板響應式微調：當螢幕太小時調整間距 */
+@media (max-width: 600px) {
+    .timeline::before {
+        left: 20px;
+    }
+    .timeline-item {
+        flex-direction: column;
+    }
+    .timeline-time {
+        width: auto;
+        text-align: left;
+        padding-left: 50px;
+        margin-bottom: 10px;
+    }
+    .timeline-badge {
+        left: 2px;
+    }
+    .timeline-content {
+        margin-left: 50px;
+        width: calc(100% - 50px);
+    }
+}
+
+.tips-container {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.tip-card {
+    display: flex;
+    align-items: flex-start; 
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #ff4757; 
+    transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.tip-icon {
+    font-size: 2.5rem;
+    margin-right: 20px;
+    line-height: 1;
+}
+
+.tip-content h3 {
+    font-size: 1.3rem;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.tip-content p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.tip-content strong {
+    color: #ff4757; 
+}
+
+@media (max-width: 768px) {
+    .tips-grid {
+        grid-template-columns: 1fr; 
+    }
+    .tip-card {
+        padding: 20px;
+    }
+}
